@@ -98,7 +98,7 @@ export function Hero() {
               href={profile.resumeUrl}
               variant="secondary"
               size="lg"
-              download="Justin_Thomas_Resume_2026.pdf"
+              download="Justin_Resume.pdf"
             >
               <Download className="h-4 w-4" />
               Download Resume

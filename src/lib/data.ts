@@ -12,7 +12,7 @@ export const profile = {
   location: "Kannur, Kerala · Available remotely",
   email: "thomasjustin2203@gmail.com",
   phone: "+91 70129 31824",
-  resumeUrl: "/Justin_Thomas_Resume_2026.pdf",
+  resumeUrl: "/Justin_Resume.pdf",
   socials: {
     github: "https://github.com/JustinCheeramattathil",
     githubHandle: "JustinCheeramattathil",
