@@ -62,19 +62,6 @@ export type Experience = {
 
 export const experiences: Experience[] = [
   {
-    role: "Consultant Developer",
-    company: "Neology Inc",
-    period: "Mar 2025 – Nov 2025",
-    start: "2025",
-    highlights: [
-      "Engineered large-scale tolling systems for transport networks",
-      "Built and shipped payment gateway integrations end-to-end",
-      "Met strict regulatory and compliance requirements",
-      "Drove performance optimization across critical user flows",
-    ],
-    stack: ["Flutter", "Dart", "Payment Gateways", "REST APIs"],
-  },
-  {
     role: "Software Engineer",
     company: "Seeroo IT Solutions",
     period: "Sept 2024 – Present",
@@ -86,6 +73,19 @@ export const experiences: Experience[] = [
       "Delivered measurable performance improvements",
     ],
     stack: ["Flutter", "Swift", "REST APIs", "SDKs"],
+  },
+  {
+    role: "Consultant Developer",
+    company: "Neology Inc",
+    period: "Mar 2025 – Nov 2025",
+    start: "2025",
+    highlights: [
+      "Engineered large-scale tolling systems for transport networks",
+      "Built and shipped payment gateway integrations end-to-end",
+      "Met strict regulatory and compliance requirements",
+      "Drove performance optimization across critical user flows",
+    ],
+    stack: ["Flutter", "Dart", "Payment Gateways", "REST APIs"],
   },
   {
     role: "Junior Flutter Developer",
